@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f7f6;
+    color: #2c3e50;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 60px;
+    background: #3a6449;
+    color: #fff;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 32px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #cde6d8;
+}
+
+/* AUTH BUTTON */
+.auth-btn a {
+    text-decoration: none;
+    margin-left: 10px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn-login {
+    background: transparent;
+    border: 1px solid #cde6d8;
+    color: #cde6d8;
+}
+
+.btn-daftar {
+    background: #4f7d61;
+    color: #fff;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+    background: linear-gradient(
+        rgba(58, 100, 73, 0.88),
+        rgba(58, 100, 73, 0.88)
+    ),
+    url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') center/cover;
+    color: #fff;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+.btn-hijau {
+    display: inline-block;
+    background: #4f7d61;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-hijau:hover {
+    background: #3a6449;
+}
+
+/* BOOKS */
+.books {
+    padding: 60px;
+}
+
+.books h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #3a6449;
+}
+
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.book-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform .2s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+.book-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.book-card h4 {
+    font-size: 16px;
+}
+
+.book-card span {
+    font-size: 13px;
+    color: #7f8c8d;
+}
+
+/* TENTANG */
+.tentang {
+    padding: 60px;
+    text-align: center;
+    background: #e6efe9;
+}
+
+.tentang h2 {
+    margin-bottom: 10px;
+    color: #3a6449;
+}
+
+/* FOOTER */
+.footer {
+    background: #3a6449;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}

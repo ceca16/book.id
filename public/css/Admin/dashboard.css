@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #e8f0e4;
+    color: #2f4f2f;
+}
+
+/* NAVBAR */
+.navbar {
+    background: white;
+    padding: 14px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+}
+
+.logo img {
+    width: 28px;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.menu li {
+    cursor: pointer;
+    color: #4f7c4f;
+    height: 36px;
+    display: flex;
+    align-items: center;
+}
+
+.menu .active {
+    background: #cfe4c9;
+    padding: 6px 16px;
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+/* HERO */
+.hero {
+    margin: 20px 50px;
+    border-radius: 18px;
+    padding: 60px;
+    background-image:
+        linear-gradient(
+            rgba(240, 248, 235, 0.9),
+            rgba(240, 248, 235, 0.9)
+        ),
+        url("https://images.unsplash.com/photo-1512820790803-83ca734da794");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-text h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    color: #5f7f5f;
+}
+
+/* INFO CARD */
+.info {
+    margin: 30px 50px;
+    display: flex;
+    gap: 30px;
+}
+
+.info-card {
+    background: white;
+    flex: 1;
+    padding: 20px;
+    border-radius: 16px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+.info-card span {
+    font-size: 28px;
+}
+
+/* BOOKS */
+.books {
+    margin: 40px 50px;
+}
+
+.books h2 {
+    margin-bottom: 25px;
+}
+
+.book-list {
+    display: flex;
+    gap: 26px;
+    align-items: stretch;
+    flex-wrap: wrap;
+}
+
+.book-card {
+    background: white;
+    width: 200px;
+    padding: 18px;
+    border-radius: 18px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.book-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 14px;
+}
+
+.book-card h4 {
+    font-size: 15px;
+    min-height: 40px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.book-publisher {
+    font-size: 13px;
+    color: #6f8f6f;
+    min-height: 20px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.detail-btn {
+    margin-top: auto;
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 10px;
+    background: #8fb68f;
+    color: white;
+    cursor: pointer;
+}
+.btn-hijau {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 22px;
+    background: #8fb68f;
+    color: white;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-hijau:hover {
+    background: #7aa97a;
+}
+.menu li a {
+    text-decoration: none;
+    color: #4f7c4f;
+    padding: 6px 16px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.menu li a:hover {
+    background: #e2f1dc;
+}
+.logout-btn {
+    background: #e57373;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.logout-btn:hover {
+    background: #d65c5c;
+}
+
+.book-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.book-modal.show {
+    display: flex;
+}
+
+.book-modal-content {
+    width: min(980px, 100%);
+    background: #fff;
+    border-radius: 16px;
+    padding: 18px;
+    position: relative;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+}
+
+.book-modal-close {
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    border: none;
+    background: transparent;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    color: #3c5b3c;
+}
+
+.book-modal-body {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+}
+
+.book-modal-body img {
+    width: 210px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.book-modal-info h3 {
+    margin-bottom: 10px;
+    color: #2f4f2f;
+}
+
+.book-modal-info p {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #3f5f3f;
+}
+
+.book-modal-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.book-modal-description {
+    margin-top: 2px;
+    background: #f4f9f1;
+    border-radius: 8px;
+    padding: 10px;
+    line-height: 1.45;
+    max-height: 130px;
+    overflow: auto;
+}
+
+.borrowers-btn-row {
+    margin-top: 8px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.modal-borrowers-btn {
+    width: auto;
+    margin-top: 0;
+    padding: 8px 14px;
+    flex: 0 0 auto;
+}
+
+.borrowers-panel {
+    margin-top: 40px;
+    background: #f4f9f1;
+    border-radius: 8px;
+    padding: 10px;
+    width: 280px;
+    min-height: 120px;
+    max-height: 260px;
+    overflow: auto;
+}
+
+.borrowers-summary {
+    font-size: 13px;
+    color: #315031;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.borrowers-list {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.borrowers-list li {
+    font-size: 13px;
+    color: #3f5f3f;
+    margin-bottom: 4px;
+}
+
+@media (max-width: 768px) {
+    .book-modal-body {
+        flex-direction: column;
+    }
+
+    .book-modal-body img {
+        width: 100%;
+        height: 280px;
+    }
+
+    .borrowers-panel {
+        width: 100%;
+        margin-top: 0;
+        max-height: none;
+    }
+}

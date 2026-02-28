@@ -1,0 +1,175 @@
+/* ================= ROOT COLOR ================= */
+:root {
+    --bg-main: #d1e8dc;
+    --bg-soft: #c4dfd3;
+    --green-main: #2f8f6b;
+    --green-soft: #3fa97d;
+    --text-main: #1f3d33;
+    --text-muted: #466e60;
+}
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--bg-main), var(--bg-soft));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-main);
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    height: 600px;
+    display: flex;
+    border-radius: 22px;
+    overflow: hidden;
+    background: linear-gradient(135deg, var(--bg-soft), #b7d6c8);
+    box-shadow: 0 25px 70px rgba(0,0,0,0.25);
+}
+
+.left {
+    flex: 1;
+    position: relative;
+    background:
+        linear-gradient(
+            rgba(47, 143, 107, 0.85),
+            rgba(63, 169, 125, 0.9)
+        ),
+        url("/aset/R-removebg-preview.png") center no-repeat;
+    background-size: 55%;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.overlay h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    color: #ffffff;
+}
+
+.overlay p {
+    font-size: 17px;
+    color: #eaf6f1;
+    line-height: 1.6;
+    max-width: 320px;
+}
+
+.right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+}
+
+.login-box,
+.signup-box {
+    width: 100%;
+    max-width: 360px;
+}
+
+.login-box h2,
+.signup-box h2 {
+    font-size: 30px;
+    margin-bottom: 28px;
+    color: var(--text-main);
+}
+
+.login-box input,
+.signup-box input {
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(47,143,107,0.3);
+    outline: none;
+    background: rgba(255,255,255,0.6);
+    color: var(--text-main);
+    font-size: 15px;
+}
+
+.login-box input::placeholder,
+.signup-box input::placeholder {
+    color: var(--text-muted);
+}
+
+.login-box button,
+.signup-box button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--green-main), var(--green-soft));
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.login-box button:hover,
+.signup-box button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(47,143,107,0.4);
+}
+
+.error {
+    background: rgba(255, 80, 80, 0.18);
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: #8b1e1e;
+}
+
+.login-link {
+    margin-top: 18px;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.login-link a {
+    color: var(--green-main);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+.signup-box select {
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(47,143,107,0.3);
+    outline: none;
+    background: rgba(255,255,255,0.6);
+    color: var(--text-main);
+    font-size: 15px;
+    appearance: none;
+    cursor: pointer;
+}
+
+.signup-box select option {
+    color: var(--text-main);
+}
